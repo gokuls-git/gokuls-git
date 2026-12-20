@@ -3,7 +3,7 @@
 
 ### 🚀 Elevate Your Digital Experience with Expert UI Development!
 
-I'm [Gokul](https://portfolio-3d-plum-sigma.vercel.app/
+I'm [Gokul](https://gokul-s-eta.vercel.app/
 ), a **Frontend Developer** with a passion for crafting immersive and high-performance web applications. With expertise in **React.js, Next.js, Three.js, GSAP**, and modern UI frameworks, I create visually stunning and **user-centric digital experiences** that drive engagement and performance.
 
 💡 **Why Work With Me?**
